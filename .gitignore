@@ -1,0 +1,12 @@
+# Konfigurasi lokal (gunakan app/config.sample.php sebagai template)
+app/config.php
+
+# Dokumen skripsi / Word sementara
+*.docx
+~$*
+
+# File OS & log
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
