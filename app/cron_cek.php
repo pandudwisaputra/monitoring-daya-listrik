@@ -45,7 +45,7 @@ foreach ($semua_los as $los) {
     $nama_los = $los['nama_los'];
 
     // Update tagihan bulan berjalan terlebih dahulu
-    hitung_biaya($los_id, date('Y-m-d'));
+    hitung_biaya($los_id, date('Y-m'));
 
     $ada_tunggakan = punya_tunggakan($los_id);
     if ($ada_tunggakan) {
